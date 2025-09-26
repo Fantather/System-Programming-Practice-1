@@ -1,0 +1,118 @@
+﻿namespace Practice_1_Task_2
+{
+    partial class Task2
+    {
+        /// <summary>
+        /// Обязательная переменная конструктора.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Освободить все используемые ресурсы.
+        /// </summary>
+        /// <param name="disposing">истинно, если управляемый ресурс должен быть удален; иначе ложно.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Код, автоматически созданный конструктором форм Windows
+
+        /// <summary>
+        /// Требуемый метод для поддержки конструктора — не изменяйте 
+        /// содержимое этого метода с помощью редактора кода.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.OpenCalculator = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
+            this.OpenNotepad = new System.Windows.Forms.Button();
+            this.OpenPaint = new System.Windows.Forms.Button();
+            this.button3 = new System.Windows.Forms.Button();
+            this.SuspendLayout();
+            // 
+            // OpenCalculator
+            // 
+            this.OpenCalculator.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.OpenCalculator.Location = new System.Drawing.Point(126, 97);
+            this.OpenCalculator.Name = "OpenCalculator";
+            this.OpenCalculator.Size = new System.Drawing.Size(139, 29);
+            this.OpenCalculator.TabIndex = 0;
+            this.OpenCalculator.Text = "Калькулятор";
+            this.OpenCalculator.UseVisualStyleBackColor = true;
+            this.OpenCalculator.Click += new System.EventHandler(this.OpenCalculator_Click);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.label1.Location = new System.Drawing.Point(160, 69);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(70, 25);
+            this.label1.TabIndex = 1;
+            this.label1.Text = "Меню";
+            // 
+            // OpenNotepad
+            // 
+            this.OpenNotepad.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.OpenNotepad.Location = new System.Drawing.Point(126, 141);
+            this.OpenNotepad.Name = "OpenNotepad";
+            this.OpenNotepad.Size = new System.Drawing.Size(139, 29);
+            this.OpenNotepad.TabIndex = 2;
+            this.OpenNotepad.Text = "Блокнот";
+            this.OpenNotepad.UseVisualStyleBackColor = true;
+            this.OpenNotepad.Click += new System.EventHandler(this.OpenNotepad_Click);
+            // 
+            // OpenPaint
+            // 
+            this.OpenPaint.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.OpenPaint.Location = new System.Drawing.Point(126, 186);
+            this.OpenPaint.Name = "OpenPaint";
+            this.OpenPaint.Size = new System.Drawing.Size(139, 29);
+            this.OpenPaint.TabIndex = 3;
+            this.OpenPaint.Text = "Paint";
+            this.OpenPaint.UseVisualStyleBackColor = true;
+            this.OpenPaint.Click += new System.EventHandler(this.OpenPaint_Click);
+            // 
+            // button3
+            // 
+            this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.button3.Location = new System.Drawing.Point(126, 231);
+            this.button3.Name = "button3";
+            this.button3.Size = new System.Drawing.Size(139, 29);
+            this.button3.TabIndex = 4;
+            this.button3.Text = "Другое";
+            this.button3.UseVisualStyleBackColor = true;
+            this.button3.Click += new System.EventHandler(this.button3_Click);
+            // 
+            // Task2
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(392, 360);
+            this.Controls.Add(this.button3);
+            this.Controls.Add(this.OpenPaint);
+            this.Controls.Add(this.OpenNotepad);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.OpenCalculator);
+            this.Name = "Task2";
+            this.Text = "Task 2";
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Button OpenCalculator;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Button OpenNotepad;
+        private System.Windows.Forms.Button OpenPaint;
+        private System.Windows.Forms.Button button3;
+    }
+}
+
